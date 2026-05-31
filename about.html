@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bora Housing</title>
+  <!-- Boostrap -->
+  <link rel="stylesheet" href="css/bootstrap/node_modules/bootstrap/dist/css/bootstrap.min.css" />
+
+  <!-- AOS CSS -->
+
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="css/bootstrap/node_modules/bootstrap/dist/css/bootstrap.min.css" />
+
+
+  <!-- Bootstrap icons link cdn link -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+
+<body>
+
+
+  <!-- ==============================Heading--Img--Navbar=================================== -->
+  <!-- ==============================Heading--Img--Navbar=================================== -->
+
+  <section class="about">
+
+    <img src="Images/cover/about.png" alt="" class=" about-img">
+
+    <div class="dark-overlay"></div>
+
+    <!-- Navbar -->
+    <div class="navbar-wrapper">
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg">
+          <div class="navbar-brand-wrapper">
+            <a class="navbar-brand" href="index.html">
+              <img src="Images/logo (2).png" alt="Logo" class="logo-main" />
+            </a>
+            <div class="vr-line"></div>
+          </div>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+
+              <li class="nav-item dropdown-wrapper">
+                <a class="nav-link" href="#">Projects</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="ongoing.html">Ongoing</a></li>
+                  <li><a class="dropdown-item" href="upcoming.html">Upcoming</a></li>
+                  <li><a class="dropdown-item" href="completed.html">Completed</a></li>
+                </ul>
+              </li>
+
+
+
+              <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+              <li class="nav-item"><a class="nav-link" href="jointventures.html">Joint Ventures</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+
+            <div class="contact-info">
+              <!--  <div class="call-text">
+                <i class="bi bi-telephone-fill"></i> <a href="tel:+919677077988" class="call-number">+91 96770 77988</a>
+              </div> -->
+              <!-- Contact Button -->
+            <button type="button" class="contact-btn" onclick="window.location.href='tel:+919677077988'">
+  <i class="bi bi-telephone-fill"></i> +91 96770 77988
+</button>
+
+
+
+            </div>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+
+
+    <!-- Offcanvas -->
+    <div class="offcanvas offcanvas-start custom-offcanvas" tabindex="-1" id="mobileMenu">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">
+          <div class="logo-offcanva">
+            <a class="navbar-brand" href="index.html">
+              <img src="Images/logo (2).png" alt="Logo" />
+            </a>
+          </div>
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+
+      <div class="offcanvas-body">
+
+
+        <ul class="navbar-nav custom-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+
+
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="collapse" href="#projectsCollapse" role="button" aria-expanded="false"
+              aria-controls="projectsCollapse">
+              Projects ▾
+            </a>
+            <div class="collapse ps-3" id="projectsCollapse">
+              <a class="nav-link" href="ongoing.html">Ongoing</a>
+              <a class="nav-link" href="upcoming.html">Upcoming</a>
+              <a class="nav-link" href="completed.html">Completed</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="careers.html">Careers</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="jointventures.html">Joint Ventures</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+        </ul>
+
+        <hr class="custom-divider">
+
+        <div class="contact-box">
+         <!--  <p class="mb-1"><i class="bi bi-telephone-fill"></i></p>
+          <strong>+91 987654321</strong> -->
+        </div>
+
+        <button class="get-in-touch-btn" ><i class="bi bi-telephone-fill"></i> +91 96770 77988</button>
+      </div>
+    </div>
+
+    <div class="side-btn">
+  <button type="button" data-bs-toggle="modal" data-bs-target="#popupone">
+    Enquiry Now
+  </button>
+</div>
+
+
+
+
+    <!--   <div class="about-content">
+      <h1>About us</h1>
+    </div>
+
+    <div class="about-sub-head">
+      <h4>We build homes where every <br>detail is driven by design,<br> function, and long-term value.</h4>
+    </div> -->
+
+  </section>
+
+  <!-- ======================================About company============================================ -->
+  <!-- ======================================About company============================================ -->
+
+
+
+  <section class="about-company">
+    <div class="container">
+      <div class="row">
+
+        <!-- Left Side Marquee -->
+        <div class="col-lg-4">
+
+          <img src="Images/New/About.svg" alt="">
+        </div>
+
+        <!-- Right Side Content -->
+        <div class="col-lg-8">
+          <div class="about-heading">
+            <h1>About Us</h1>
+          </div>
+          <div class="about-description">
+            Bora Housing Private Limited is a new-age real estate development company committed to crafting smart,
+            efficient, and lifestyle-oriented homes for modern India.
+            At Bora Housing, we believe great living begins with great design. That’s why all our projects are driven by
+            the principles of zero dead space, natural light optimization, functional layouts, and long-term
+            sustainability. Whether it’s a premium villa, apartment or plot, every Bora Housing development is built
+            with purpose, precision, and passion
+
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================about vision--Mission============================================== -->
+  <!-- ====================================about vision--Mission============================================== -->
+
+
+
+  <section class="abt-vision-mission-section">
+    <div class="container">
+      <div class="row">
+        <!-- Vision -->
+        <div class="col-md-6">
+          <div class="abt-vision">
+            <div class="icon-box">
+              <i class="bi bi-gem"></i>
+            </div>
+            <h3>Vision</h3>
+            <p>
+              To develop quality spaces catering to lifestyle-conscious<br> home buyers.
+            </p>
+          </div>
+        </div>
+
+        <!-- Mission -->
+        <div class="col-md-6">
+          <div class="abt-mission">
+            <div class="icon-box">
+              <i class="bi bi-rocket-takeoff-fill"></i>
+            </div>
+            <h3>Mission</h3>
+            <p>
+              We're committed to shaping the city's future, with a vision to deliver 1.2 million sq-ft of impactful
+              development by 2040.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================mill======================================================== -->
+  <!-- ==========================================mill======================================================== -->
+
+ <!--  <section class="abt-Milestones">
+    <!-- Background Carousel 
+    <div id="milestoneCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="Images/Resize-img/BOrawebsite_01.jpg" class="milestone-bg-img" alt="Milestone 1">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Dark Overlay 
+    <div class="milestone-overlay"></div>
+
+    <!-- Milestone Boxes 
+    <div class="container milestone-box-container">
+      <div class="row justify-content-center">
+
+        <!-- Milestone Box 1 
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="milestone-box">
+            <div class="milestone-icon"><i class="bi bi-building"></i></div>
+            <div class="milestone-value">2.5 Lakh</div>
+            <p class="milestone-label">sqft Construction Completed</p>
+          </div>
+        </div>
+
+        <!-- Milestone Box 2 
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="milestone-box">
+            <div class="milestone-icon"><i class="bi bi-house-check-fill"></i></div>
+            <div class="milestone-value">4 Million</div>
+            <p class="milestone-label">sqft of Plotted Development</p>
+          </div>
+        </div>
+
+        <!-- Milestone Box 3 
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="milestone-box">
+            <div class="milestone-icon"><i class="bi bi-people-fill"></i></div>
+            <div class="milestone-value">1000+</div>
+            <p class="milestone-label">Home Buyers & Investors</p>
+          </div>
+        </div>
+
+        <!-- Milestone Box 4
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="milestone-box">
+            <div class="milestone-icon"><i class="bi bi-briefcase-fill"></i></div>
+            <div class="milestone-value">9+</div>
+            <p class="milestone-label">Projects Completed</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section> -->
+
+
+<section class="abt-Milestones-section">
+  <!-- Static Background Image -->
+  <img src="Images/New/Page-1.jpg" class="milestones-bg-image" alt="Milestone">
+
+  <!-- Dark Overlay -->
+  <div class="milestones-overlay-layer"></div>
+
+  <!-- Custom Wrapper -->
+  <div class="milestones-wrapper">
+    <div class="container">
+      <div class="milestones-row row">
+        <!-- Milestone 1 -->
+     <!-- Milestone 1 -->
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="milestones-card">
+    <div class="milestones-card-icon"><i class="bi bi-building"></i></div>
+    <div class="milestones-card-value milestone-value"
+         data-start="0"
+         data-end="2.5"
+         data-decimals="1"
+         data-suffix=" Lakh"></div>
+    <p class="milestones-card-label">sqft Construction Completed</p>
+  </div>
+</div>
+
+<!-- Milestone 2 -->
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="milestones-card">
+    <div class="milestones-card-icon"><i class="bi bi-house-check-fill"></i></div>
+    <div class="milestones-card-value milestone-value"
+         data-start="0"
+         data-end="4"
+         data-suffix=" Million"></div>
+    <p class="milestones-card-label">sqft of Plotted Development</p>
+  </div>
+</div>
+
+<!-- Milestone 3 -->
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="milestones-card">
+    <div class="milestones-card-icon"><i class="bi bi-people-fill"></i></div>
+    <div class="milestones-card-value milestone-value"
+         data-start="0"
+         data-end="1000"
+         data-suffix="+"></div>
+    <p class="milestones-card-label">Home Buyers &<br> Investors</p>
+  </div>
+</div>
+
+<!-- Milestone 4 -->
+<div class="col-12 col-sm-6 col-lg-3">
+  <div class="milestones-card">
+    <div class="milestones-card-icon"><i class="bi bi-briefcase-fill"></i></div>
+    <div class="milestones-card-value milestone-value"
+         data-start="0"
+         data-end="9"
+         data-suffix="+"></div>
+    <p class="milestones-card-label">Projects <br>Completed</p>
+  </div>
+</div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+  <!-- ====================================Why-Choose-us================================ -->
+  <!-- ====================================Why-Choose-us================================ -->
+
+
+
+  <section class="why-choose-section">
+    <div class="container">
+      <h2 class="why-title">Why Choose Us</h2>
+      <p class="why-subtitle">
+        Every project is guided by transparency, quality, and a belief that better design leads to better living.
+      </p>
+
+      <div class="choose-grid">
+        <div class="row g-4">
+          <!-- Box 1 -->
+          <div class="col-md-3 col-sm-6">
+            <div class="choose-box">
+              <div class="choose-icon">
+                <i class="bi bi-house-door-fill"></i>
+              </div>
+              <div class="choose-content">
+                <h4 class="choose-title">Smart Design</h4>
+                <hr>
+                <p class="choose-text">Every layout is optimised for function, comfort, and natural light.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Box 2 -->
+          <div class="col-md-3 col-sm-6">
+            <div class="choose-box">
+              <div class="choose-icon">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div class="choose-content">
+                <h4 class="choose-title">Right Locations</h4>
+                <hr>
+                <p class="choose-text">We choose sites that connect you to work, school, and city life.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Box 3 -->
+          <div class="col-md-3 col-sm-6">
+            <div class="choose-box">
+              <div class="choose-icon">
+                <i class="bi bi-hand-thumbs-up-fill"></i>
+              </div>
+              <div class="choose-content">
+                <h4 class="choose-title">Built-in Trust</h4>
+                <hr>
+                <p class="choose-text">No hidden clauses, just open processes and honest delivery.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Box 4 -->
+          <div class="col-md-3 col-sm-6">
+            <div class="choose-box">
+              <div class="choose-icon">
+                <i class="bi bi-patch-check-fill"></i>
+              </div>
+              <div class="choose-content">
+                <h4 class="choose-title">Quality Focus</h4>
+                <hr>
+                <p class="choose-text">With limited units per project, we ensure precision at every step.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==============================FQA================================================ -->
+  <!-- ==============================FQA================================================ -->
+
+
+<section class="fqcontent">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <h2 class="frequently">Frequently Asked Questions </h2>
+        <div class="accordion" id="faqAccordion">
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#q1">
+                What types of properties does Bora Housing build?
+              </button>
+            </h2>
+            <div id="q1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We develop apartments, villas, and plotted communities. Each thoughtfully designed for comfort,
+                privacy, and long-term value.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2">
+                Where are your projects located?
+              </button>
+            </h2>
+            <div id="q2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Our developments are primarily in Chennai, with a growing footprint in well-connected, high-potential
+                neighbourhoods across the city and beyond.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3">
+                Is Bora Housing RERA-compliant?
+              </button>
+            </h2>
+            <div id="q3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes, all our projects are RERA-registered and follow state regulations and quality norms.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4">
+                What makes Bora Housing different from larger developers?
+              </button>
+            </h2>
+            <div id="q4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We work on boutique-scale projects with fewer units, allowing us to focus on design precision,
+                quality, and personalised service.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5">
+                Can I visit a model unit before booking?
+              </button>
+            </h2>
+            <div id="q5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Yes, site visits and walkthroughs can be scheduled directly through our sales team.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q6">
+                Do you assist with loans and paperwork?
+              </button>
+            </h2>
+            <div id="q6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                We support home loan processing and offer complete legal transparency on documentation.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+  <a href="https://wa.me/919677077988?text=Hi%20I'm%20interested!%20Please%20send%20me%20more%20details."
+   class="whatsapp-float"
+   target="_blank"
+   title="Chat with us on WhatsApp">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+       alt="WhatsApp Icon"
+       class="whatsapp-icon">
+</a>
+
+
+
+
+  <!-- ==========================================Bottom section================================================== -->
+  <!-- ==========================================Bottom section================================================== -->
+
+  <section class="bottom-section" id="bottom-section">
+
+    <img src="Images/Resize-img/1920_01.jpg" alt="Background" class="bg-img" />
+    <div class="bg-overlay"></div>
+
+    <div class="container">
+
+      <div class="row">
+        <div class="col">
+          <div class="heading-box">
+            <h1 class="bottom-heading">Your dream <br>home awaits</h1>
+            <p class="bottom-subheading">
+              Whether you’re exploring our homes or envisioning something custom,<br>
+              we’re here to bring your dream to life.
+            </p>
+
+
+
+          </div>
+        </div>
+
+
+      </div>
+
+
+      <!-- White Box Row -->
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-12">
+            <div class="info-box">
+              <div class="footer-row">
+                <div class="footer-col">
+                  <a class="navbar-brand" href="index.html">
+                    <img src="Images/logo (2).png" alt="Logo" class="logo-imag" />
+                  </a>
+                  <p class="bottom-description">
+                    We are creators of transformative spaces that inspire, innovate, and endure.
+                  </p>
+                </div>
+                <!-- <div class="hr-vertical"></div> -->
+
+              
+
+
+                <div class="hr-vertical"></div>
+                <div class="footer-col">
+                  <p class="contact-text"><a href="tel:+919677077988"><i class="bi bi-telephone-fill"></i> +91 96770
+                      77988</a></p>
+                  <p class="contact-text"><a href="mailto:sales@borahousing.com"><i class="bi bi-envelope-at-fill"></i>
+                      sales@borahousing.com</a></p>
+                  <p class="contact-text"><span><i class="bi bi-geo-alt-fill"></i> Address</span> <br />
+                    S -38 phase2, second floor, Spencer Plaza Mall, 2, 2nd St,<br>
+                    Anna Salai, Royapettah, Chennai, Tamil Nadu 600002
+                  </p>
+                  <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener">
+                      <i class="fab fa-facebook-f"></i> Facebook
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener">
+                      <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener">
+                      <i class="fab fa-youtube"></i> YouTube
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener">
+                      <i class="fab fa-twitter"></i> Twitter
+                    </a>
+                  </div>
+
+                </div>
+              </div>
+
+
+              <hr class="text-black" />
+              <div class="row">
+                <div class="col">
+                  <p class="footer-note">
+                    &copy; Copyright 2025 Bora Housing. All Rights Reserved |
+                    Marketed by <a href="https://www.yungmedia.com/">Yung</a>
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+  <!-- =================================Bootstrap modal========================================= -->
+  <!-- =================================Bootstrap modal========================================= -->
+  <!-- Modal -->
+  <div class="modal fade popupone" id="popupone" tabindex="-1" aria-labelledby="popuponeLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="popuponeLabel">Contact Us</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body">
+          <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder=" name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder=" email">
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder=" phone number">
+
+            <button type="submit" class="submit-btn">Submit</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+  <!-- =======================================scroll down navbar fit with top javascript ==================================== -->
+<!-- =======================================scroll down navbar fit with top javascript ==================================== -->
+
+
+
+<script>
+  function animateValue(el, start, end, duration, isDecimal, suffix) {
+    let startTime = null;
+
+    function step(timestamp) {
+      if (!startTime) startTime = timestamp;
+      const progress = Math.min((timestamp - startTime) / duration, 1);
+      const value = isDecimal
+        ? (start + (end - start) * progress).toFixed(1)
+        : Math.floor(start + (end - start) * progress);
+
+      el.textContent = value + suffix;
+
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        // ✅ Force correct final number
+        if (isDecimal) {
+          el.textContent = (!isNaN(end) ? end.toFixed(1) : 0) + suffix;
+        } else {
+          el.textContent = (!isNaN(end) ? end : 0) + suffix;
+        }
+      }
+    }
+
+    requestAnimationFrame(step);
+  }
+
+  const animatedMilestones = document.querySelectorAll('.milestone-value[data-type]');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        const type = el.getAttribute('data-type');
+        const start = parseFloat(el.getAttribute('data-start')) || 0;
+        const end = parseFloat(el.getAttribute('data-end')) || 0;
+        const suffix = el.getAttribute('data-suffix') || '';
+        const isDecimal = type === 'decimal';
+
+        animateValue(el, start, end, 2000, isDecimal, suffix);
+        observer.unobserve(el);
+      }
+    });
+  }, { threshold: 0.5 });
+
+  animatedMilestones.forEach(counter => observer.observe(counter));
+</script>
+
+
+  <script src="css/bootstrap/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <script src="css/bootstrap/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <!-- ==============================================Runing Number that 3 Boxs=========================== -->
+  <!-- ==============================================Runing Number that 3 Boxs=========================== -->
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const counters = document.querySelectorAll(".milestone-value");
+
+  counters.forEach(counter => {
+    let start = parseFloat(counter.dataset.start) || 0;
+    let end = parseFloat(counter.dataset.end) || 0;
+    let suffix = counter.dataset.suffix || "";
+    let decimals = parseInt(counter.dataset.decimals) || 0;
+    let duration = 2000; // 2 seconds
+    let frameRate = 30;  // update per ms
+    let steps = duration / frameRate;
+    let stepValue = (end - start) / steps;
+    let current = start;
+    let step = 0;
+
+    let interval = setInterval(() => {
+      step++;
+      current += stepValue;
+
+      if (step >= steps) {
+        current = end; // fix rounding issues
+        clearInterval(interval);
+      }
+
+      counter.textContent = current.toFixed(decimals) + suffix;
+    }, frameRate);
+  });
+});
+</script>
+
+
+
+
+<!-- =======================================scroll down navbar fit with top javascript ==================================== -->
+<!-- =======================================scroll down navbar fit with top javascript ==================================== -->
+
+
+<script>
+window.addEventListener("scroll", function() {
+  const navbarWrapper = document.querySelector(".navbar-wrapper");
+  
+  if (window.scrollY > 90) { // adjust value if needed
+    navbarWrapper.classList.add("scrolled");
+  } else {
+    navbarWrapper.classList.remove("scrolled");
+  }
+});
+</script>
+
+
+</body>
+
+
+
+
+</html>

@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bora Housing</title>
+  <link rel="icon" href="Images/favicon.png" type="image/x-icon">
+
+  <!-- style.css Linked -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="css/bootstrap/node_modules/bootstrap/dist/css/bootstrap.min.css" />
+
+  <!--Bootstrap Icons-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+
+  <!-- AOS CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Owl Carousel -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
+
+  <!-- New Icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+
+</head>
+
+<body>
+
+  <!-- ========================================================================================================================== -->
+  <!-- Hero Section & Glass Cards -->
+  <!-- ========================================================================================================================== -->
+
+  <section id="section1">
+
+    <!--bg Image -->
+    <img id="Mainimage" src="Images/Resize-img/1920_02.jpg" alt="Background">
+
+    <div class="dark-overlay"></div>
+
+    <!-- Navbar -->
+    <div class="navbar-wrapper">
+      <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg">
+          <div class="navbar-brand-wrapper">
+            <a class="navbar-brand" href="index.html">
+              <img src="Images/logo (2).png" alt="Logo" class="logo-main" />
+            </a>
+            <div class="vr-line"></div>
+          </div>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+
+              <li class="nav-item dropdown-wrapper">
+                <a class="nav-link" href="#">Projects</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="ongoing.html">Ongoing</a></li>
+                  <li><a class="dropdown-item" href="upcoming.html">Upcoming</a></li>
+                  <li><a class="dropdown-item" href="completed.html">Completed</a></li>
+                </ul>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+              <li class="nav-item"><a class="nav-link" href="jointventures.html">Joint Ventures</a></li>
+              <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            </ul>
+
+            <div class="contact-info">
+              <!--  <div class="call-text">
+                <i class="bi bi-telephone-fill"></i> <a href="tel:+919677077988" class="call-number">+91 96770 77988</a>
+              </div> -->
+              <!-- Contact Button -->
+            <button type="button" class="contact-btn" onclick="window.location.href='tel:+919677077988'">
+  <i class="bi bi-telephone-fill"></i> +91 96770 77988
+</button>
+
+
+
+            </div>
+          </div>
+
+
+
+
+        </nav>
+      </div>
+    </div>
+
+
+
+
+
+
+    <!-- Offcanvas -->
+    <div class="offcanvas offcanvas-start custom-offcanvas" tabindex="-1" id="mobileMenu">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">
+          <div class="logo-offcanva">
+            <a class="navbar-brand" href="index.html">
+              <img src="Images/logo (2).png" alt="Logo" />
+            </a>
+          </div>
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+
+      <div class="offcanvas-body">
+
+
+        <ul class="navbar-nav custom-nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+
+
+          <li class="nav-item">
+            <a class="nav-link" data-bs-toggle="collapse" href="#projectsCollapse" role="button" aria-expanded="false"
+              aria-controls="projectsCollapse">
+              Projects ▾
+            </a>
+            <div class="collapse ps-3" id="projectsCollapse">
+              <a class="nav-link" href="ongoing.html">Ongoing</a>
+              <a class="nav-link" href="upcoming.html">Upcoming</a>
+              <a class="nav-link" href="completed.html">Completed</a>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="careers.html">Careers</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="jointventures.html">Joint Ventures</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+        </ul>
+
+        <hr class="custom-divider">
+
+        <div class="contact-box">
+          <!--  <p class="mb-1"> <i class="bi bi-telephone-fill"></i></p>
+          <strong>+91 987654321</strong> -->
+        </div>
+
+        <button class="get-in-touch-btn"> +91 96770 77988</button>
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+    
+    <div class="side-btn">
+  <button type="button" data-bs-toggle="modal" data-bs-target="#popupone">
+    Enquiry Now
+  </button>
+</div> 
+
+   
+
+
+
+
+    <!--  <div class="container">
+      <div class="row subheading">
+        <div class="col-lg-6 left-content" data-aos="fade-right" data-aos-delay="200" data-aos-duration="700"
+          data-aos-easing="ease-in-out" data-aos-once="true">
+          <h1>
+            We developed landmark real estate <br>
+            projects that deliver lasting value to<br>
+            investors and communities.
+          </h1>
+        </div>
+
+        <div class="col-lg-6 right-content" data-aos="fade-left" data-aos-delay="200" data-aos-duration="700"
+          data-aos-easing="ease-in-out" data-aos-once="true">
+          <button>View Services <i class="bi bi-arrow-right-circle-fill"></i></button>
+        </div>
+      </div>
+    </div> 
+ -->
+    <!-- Glass Cards  -->
+    <!--  <div class=" container ">
+
+      <div class="row glass-wrapper">
+
+        <div class="col-lg-4 col-md-6 col-12">
+
+          <div class="glass-card " data-aos="fade-right" data-aos-delay="200" data-aos-duration="700"
+            data-aos-easing="ease-in-out" data-aos-once="true">
+
+            <div class="glass-icon"><img src="Images/icons/i1.png"></div>
+
+            <hr class="">
+
+            <div class="glass-title">Built for Life</div>
+
+            <div class="glass-text ">
+              Crafted homes and plots that grow with you, in every stage.
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12">
+
+          <div class="glass-card " data-aos="fade-up" data-aos-delay="200" data-aos-duration="700"
+            data-aos-easing="ease-in-out" data-aos-once="true">
+
+            <div class="glass-icon"><img src="Images/icons/i2.png"></div>
+
+            <hr class="">
+
+            <div class="glass-title">Seamless Experience</div>
+
+            <div class="glass-text ">
+
+              We simplify the journey from<br> decision to delivery with trusted support.
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-12">
+
+          <div class="glass-card " data-aos="fade-left" data-aos-delay="2 00" data-aos-duration="700"
+            data-aos-easing="ease-in-out" data-aos-once="true">
+
+            <div class="glass-icon"><img src="Images/icons/i3.png"></i></div>
+
+            <hr class="">
+
+            <div class="glass-title">Rooted in Trust</div>
+
+            <div class="glass-text ">
+
+              Two decades of credibility Built on trust, enduring by design.
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div> -->
+
+
+
+
+
+
+
+
+  </section>
+
+  <!-- ========================================================================================================================== -->
+  <!-- Mission Section -->
+  <!-- ========================================================================================================================== -->
+
+
+  <section class="mission-section">
+
+    
+
+
+
+
+    <div class="container">
+
+     
+
+
+      
+
+
+      <div class="row">
+        
+
+
+        <div class="col-4">
+
+
+ <img src="Images/New/home-page.svg" class="building"> 
+
+
+
+          
+
+
+
+
+
+
+        </div>
+
+        <div class="col-lg-8">
+
+          <div class="mission-heading" data-aos="fade-up" data-aos-delay="200" data-aos-duration="600"
+            data-aos-easing="ease-in-out" data-aos-once="true">
+
+            <h2>
+
+              From the <span>Heart Of Chennai,</span> we build spaces that, grow with people and
+              purpose.
+
+            </h2>
+
+          </div>
+
+          <div class="row mission-info">
+
+            <div class="col-lg-6">
+
+              <div class="vision" data-aos="fade-up" data-aos-delay="400" data-aos-duration="700"
+                data-aos-easing="ease-in-out" data-aos-once="true">
+
+                <h3 class=""><i class="bi bi-gem "></i> Our vision</h3>
+
+                <h6 class="">
+
+                  To develop quality spaces catering to lifestyle-conscious home buyers.
+
+
+                </h6>
+
+              </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+              <div class="mission" data-aos="fade-up" data-aos-delay="400" data-aos-duration="700"
+                data-aos-easing="ease-in-out" data-aos-once="true">
+
+                <h3 class=""><i class="bi bi-rocket-takeoff-fill "></i> Our mission</h3>
+
+                <h6 class="">
+
+                  We're committed to shaping the city's future, with a vision to deliver 1.2 million sq-ft of
+
+                  impactful development by 2040.
+
+
+
+                </h6>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- ========================================================================================================================== -->
+  <!-- Project Section -->
+  <!-- ========================================================================================================================== -->
+
+
+
+  <section class="project-showcase-section">
+    <div class="container">
+      <h2 class=" ">
+        <!-- <span>P</span><span>R</span><span>O</span><span>J</span><span>E</span><span>C</span><span>T</span><span>S</span> -->
+
+        Our Ongoing Projects
+      </h2>
+
+      <div class="row">
+        <div class="col">
+          <div class="owl-carousel owl-theme">
+
+
+            <!-- Project 2 -->
+            <div class="project-card">
+              <img src="Images/New/Ongoing-3.jpg" class="img-fluid project-bg" alt="Teak Meadows">
+              <div class="status-label">Under Construction</div>
+              <div class="project-overlay">
+                <p class="project-location"><i class="bi bi-geo-alt our"></i> GST Road</p>
+                <hr class="line2">
+                <h5 class="project-title">Teak Meadows</h5>
+                <p class="project-size">110 Acres</p>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card">
+              <img src="Images/Resize-img/bora-2.jpg" class="img-fluid project-bg" alt="Teak Meadows">
+              <div class="status-label">Under Construction</div>
+              <div class="project-overlay">
+                <p class="project-location"><i class="bi bi-geo-alt our"></i> Pudupakkam</p>
+                <hr class="line2">
+                <h5 class="project-title">Bora Trinity Row</h5>
+                <p class="project-size"> 2 & 3 BHK Villas</p>
+              </div>
+            </div>
+
+
+            <div class="project-card">
+              <img src="Images/Resize-img/bora-opus.jpg" class="img-fluid project-bg" alt="Teak Meadows">
+              <div class="status-label">Under Construction</div>
+              <div class="project-overlay">
+                <p class="project-location"><i class="bi bi-geo-alt our"></i> Pudupakkam</p>
+                <hr class="line2">
+                <h5 class="project-title">Bora OPUS</h5>
+                <p class="project-size"> 2 & 3 BHK Villas</p>
+              </div>
+            </div>
+
+
+           <!--  <div class="project-card">
+              <img src="Images/Resize-img/bora-2.jpg" class="img-fluid project-bg" alt="Teak Meadows">
+              <div class="status-label">Ready to Build</div>
+              <div class="project-overlay">
+                <p class="project-location"><i class="bi bi-geo-alt our"></i> Pudupakkam</p>
+                <hr class="line2">
+                <h5 class="project-title">Bora Trinity Row</h5>
+                <p class="project-size"> 3BHK 757 Sq.Ft.</p>
+              </div>
+            </div> -->
+
+
+
+
+
+
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================================================================================================== -->
+  <!-- Images with Content -->
+  <!-- ========================================================================================================================== -->
+
+  <section class="future-section">
+    <div class="container">
+      <div class="future-row">
+
+        <!-- Left Side -->
+        <div class="future-left-box" data-aos="fade-up" data-aos-delay="200" data-aos-duration="700"
+          data-aos-easing="ease-in-out">
+         <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3071.82728361157!2d80.25872747381185!3d13.061411912905458!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5266165d0b65b3%3A0x438ffa9f99af5b44!2sBora%20Housing%20Private%20Limited!5e1!3m2!1sen!2sin!4v1755492614181!5m2!1sen!2sin" 
+  class="main-image"
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+
+          <!-- Rating Card -->
+          <div class="rating-card">
+            <div class="text-center">
+              <h3 class="rating-score">4.9</h3>
+              <div class="rating-images">
+                <img src="Images/Main.jpg" class="circle-img" />
+                <img src="Images/h1.jpg" class="circle-img" />
+                <img src="Images/Con-img/con2.png" class="circle-img" />
+              </div>
+              <p class="start"><i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+                <i class="bi bi-star-fill"></i>
+
+              </p>
+              <small class="rating-caption">1000+ customers</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side -->
+        <div class="future-right-box" data-aos="fade-up" data-aos-delay="500" data-aos-duration="700"
+          data-aos-easing="ease-in-out">
+          <!--  <div class="ourcommitment" data-aos="zoom-out">
+            <marquee behavior="scroll" direction="left" scrollamount="2" loop="infinite">
+              OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT ·
+              OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT ·
+              OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT ·
+              OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT ·
+              OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT ·
+              OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT · OUR COMMITMENT ·
+            </marquee>
+          </div> -->
+
+          <h2 class="heading1">What makes us <br> different</h2>
+
+          <p class="description">
+            It’s not just about creating something good; it’s about designing, innovating, and collaborating to
+            forge remarkable and unparalleled experiences.
+          </p>
+
+          <div class="feature-item">
+            <div class="icon-wrapper"><i class="bi bi-graph-up-arrow"></i></div>
+            <div>
+              <h5>Future-Ready Vision</h5>
+              <p>We develop scalable spaces built to thrive with changing lifestyles</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="icon-wrapper"><i class="bi bi-reception-4"></i></div>
+            <div>
+              <h5>Enduring Value</h5>
+              <p>Our projects grow in worth for families, investors, and generations alike.</p>
+            </div>
+          </div>
+
+          <div class="feature-item">
+            <div class="icon-wrapper"><i class="bi bi-repeat"></i></div>
+            <div>
+              <h5>Partners in Growth</h5>
+              <p>We align with you to create assets that deliver impact and returns.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================================================================================================== -->
+  <!-- Client Review -->
+  <!-- ========================================================================================================================== -->
+
+
+  <section class="video-carousel-section">
+    <div class="container">
+      <h2 class="video-carousel-heading">Video Testimonials</h2>
+      <div class="owl-carousel owl-theme">
+
+        <!-- Video 1 -->
+        <div class="item">
+          <iframe width="100%" height="315" src="https://www.youtube.com/embed/568OesfR4FA?si=4BgTSh57S4UvQmdI"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <!-- Video 2 -->
+        <div class="item">
+          <iframe width="100%" height="315" src="https://www.youtube.com/embed/g6Q8-gAYiJA?si=sSfkR7qv7JkBrNy7"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <!-- Video 3 -->
+        <div class="item">
+          <iframe width="100%" height="315" src="https://www.youtube.com/embed/_V2fNu4K3UA?si=bnXOMAdecYZ8nUqV"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <!-- Video 4 -->
+        <div class="item">
+          <iframe width="100%" height="315" src="https://www.youtube.com/embed/55HYlDT5PVQ?si=1mmJMyUqLIHHqTL4"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <!-- Video 5 -->
+        <div class="item">
+          <iframe width="100%" height="315" src="https://www.youtube.com/embed/pgd9lCiJ_lE?si=N969rh7roixeLgVi"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ========================================================================================================================== -->
+  <!-- Inquiry Form Section -->
+  <!-- ========================================================================================================================== -->
+
+  <section  class="form-section">
+    <!-- <img src="Images/Resize-img/bora-opus.jpg" alt="Background" class="bg-image" /> -->
+
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-11 col-lg-12">
+          <div class="form-box">
+
+            <h2 class="form-heading">
+              Don’t Miss Out, Book Your Site Visit
+            </h2>
+
+            <form id="homeForm" class="row" >
+              <div class="col-md-6 ">
+                <input type="text" class="input-field" placeholder="Enter Name*" required />
+              </div>
+              <div class="col-md-6">
+                <input type="number" class="input-field" placeholder="Enter Number*" required />
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="input-field" placeholder="Enter Email*" required />
+              </div>
+
+
+
+               <div class="col-md-6">
+                <input type="tel" class="input-field" placeholder="Enter Message" required />
+              </div>
+
+           <!--     <div class="col-md-6 " >
+                <select class="forminput" required>
+                  <option value="" hidden>Your Enquiry...</option>
+                  <option>Residential</option>
+                  <option>Commercial</option>
+                  <option>Property</option>
+                </select>
+              </div>  -->
+
+<!--   <div class="col-md-6 col-6">
+  <div class="input-data-wrapper">
+    <div class="input-data">
+      <div class="input-data-trigger">Your Enquiry...</div>
+      <div class="input-data-options">
+        <span class="input-data-option">Residential</span>
+        <span class="input-data-option">Commercial</span>
+        <span class="input-data-option">Property</span>
+      </div>
+    </div>
+  </div>
+</div> -->
+
+
+              <div class="col-12">
+                <div class="note-button-group">
+                  <p class="note-message">
+                    We're excited to connect with you!<br>Required fields are marked *
+                  </p>
+                  <button type="submit" class="submit-btn">
+                    Get A Call Back
+                    <span class="btn-icon"><i class="bi bi-arrow-right"></i></span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+<a href="https://wa.me/919677077988?text=Hi%20I'm%20interested!%20Please%20send%20me%20more%20details."
+   class="whatsapp-float"
+   target="_blank"
+   title="Chat with us on WhatsApp">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+       alt="WhatsApp Icon"
+       class="whatsapp-icon">
+</a>
+
+
+
+
+
+
+  <!-- ========================================================================================================================== -->
+  <!-- Bottom Section -->
+  <!-- ========================================================================================================================== -->
+
+  <section class="bottom-section" id="bottom-section">
+
+    <img src="Images/Resize-img/1920_01.jpg" alt="Background" class="bg-img" />
+    <div class="bg-overlay"></div>
+
+    <div class="container">
+
+      <div class="row">
+        <div class="col">
+          <div class="heading-box">
+            <h1 class="bottom-heading">Your dream <br>home awaits</h1>
+            <p class="bottom-subheading">
+              Whether you’re exploring our homes or envisioning something custom,<br>
+              we’re here to bring your dream to life.
+            </p>
+
+
+
+          </div>
+        </div>
+
+
+      </div>
+
+
+      <!-- White Box Row -->
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-12">
+            <div class="info-box">
+              <div class="footer-row">
+                <div class="footer-col">
+                  <a class="navbar-brand" href="index.html">
+                    <img src="Images/logo (2).png" alt="Logo" class="logo-imag" />
+                  </a>
+                  <p class="bottom-description">
+                    We are creators of transformative spaces that inspire, innovate, and endure.
+                  </p>
+                </div>
+                <!-- <div class="hr-vertical"></div> -->
+
+              
+
+
+                <div class="hr-vertical"></div>
+                <div class="footer-col">
+                  <p class="contact-text"><a href="tel:+919677077988"><i class="bi bi-telephone-fill"></i> +91 96770
+                      77988</a></p>
+                  <p class="contact-text"><a href="mailto:sales@borahousing.com"><i class="bi bi-envelope-at-fill"></i>
+                      sales@borahousing.com</a></p>
+                  <p class="contact-text"><span><i class="bi bi-geo-alt-fill"></i> Address</span> <br />
+                    S -38 phase2, second floor, Spencer Plaza Mall, 2, 2nd St,<br>
+                    Anna Salai, Royapettah, Chennai, Tamil Nadu 600002
+                  </p>
+                  <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener">
+                      <i class="fab fa-facebook-f"></i> Facebook
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener">
+                      <i class="fab fa-instagram"></i> Instagram
+                    </a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener">
+                      <i class="fab fa-youtube"></i> YouTube
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener">
+                      <i class="fab fa-twitter"></i> Twitter
+                    </a>
+                  </div>
+
+                </div>
+              </div>
+
+
+              <hr class="text-black" />
+              <div class="row">
+                <div class="col">
+                  <p class="footer-note">
+                    &copy; Copyright 2025 Bora Housing. All Rights Reserved |
+                    Marketed by <a href="https://www.yungmedia.com/">Yung</a>
+                  </p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <!-- =================================Bootstrap modal========================================= -->
+
+  <!-- Modal -->
+
+
+
+
+  <div class="modal fade popupone" id="popupone" tabindex="-1" aria-labelledby="popuponeLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="popuponeLabel">Contact Us</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body">
+          <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder=" name">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder=" email">
+
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder=" phone number">
+
+            <button type="submit" class="submit-btn">Submit</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- owl-carousel Need  JS Scripts -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script>
+    $('.owl-carousel').owlCarousel({
+      loop: true,
+      margin: 25,
+      nav: false,
+      autoplay: true,
+      autoplayTimeout: 3000,
+      autoplayHoverPause: true,
+      navText: [
+        '<i class="fa fa-chevron-left"></i>',
+        '<i class="fa fa-chevron-right"></i>'
+      ],
+      responsive: {
+        0: { items: 1 },
+        768: { items: 2 },
+        992: { items: 3 }
+      }
+    });
+  </script>
+
+
+
+
+
+
+  <!-- Owl Carousel Init Script -->
+  <script>
+    $(document).ready(function () {
+      $(".owl-carousel").owlCarousel({
+        loop: true,
+        margin: 20,
+        nav: true,
+        dots: true,
+        autoplay: true,
+        autoplayTimeout: 5000,
+        responsive: {
+          0: {
+            items: 1
+          },
+          768: {
+            items: 2
+          },
+          992: {
+            items: 3
+          }
+        }
+      });
+    });
+  </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+
+<!-- Bootstrap JS -->
+<script src="css/bootstrap/node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+
+  AOS.init();
+
+</script>
+
+
+
+<!-- =======================================scroll down navbar fit with top javascript ==================================== -->
+<!-- =======================================scroll down navbar fit with top javascript ==================================== -->
+
+
+<script>
+window.addEventListener("scroll", function() {
+  const navbarWrapper = document.querySelector(".navbar-wrapper");
+  
+  if (window.scrollY > 90) { // adjust value if needed
+    navbarWrapper.classList.add("scrolled");
+  } else {
+    navbarWrapper.classList.remove("scrolled");
+  }
+});
+</script>
+
+
+
+
+
+
+<!-- index.html bottom local storage data   -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.getElementById("homeForm");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault(); // stop default submit
+
+    // get values from inputs
+    const name = form.querySelector('input[placeholder="Enter Name*"]').value;
+    const number = form.querySelector('input[placeholder="Enter Number*"]').value;
+    const email = form.querySelector('input[placeholder="Enter Email*"]').value;
+    const message = form.querySelector('input[placeholder="Enter Message"]').value;
+
+    // save to localStorage
+    const formData = { name, number, email, message };
+    localStorage.setItem("homeFormData", JSON.stringify(formData));
+
+    // redirect to thank you page
+    window.location.href = "thankyou.html";
+  });
+});
+</script>
+
+
+
+
+
+
+
+
+
+<script src="javascript/thankyou.js"></script>
+
+
+<!-- Project Section Heading "Project" text Animation Need Javascript -->
+<script src="javascript/project.js"></script>
+
+
+
+
+
+</html>
